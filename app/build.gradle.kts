@@ -1,5 +1,5 @@
-
-org.gradle.jvmargs=-Xmx2g -Dfile.encoding=UTF-8
-org.gradle.parallel=true
-android.useAndroidX=true
-kotlin.code.style=official
+plugins {
+    id("com.android.application") version "8.7.3" apply false
+    id("org.jetbrains.kotlin.android") version "2.0.21" apply false
+    id("org.jetbrains.kotlin.plugin.compose") version "2.0.21" apply false
+}
